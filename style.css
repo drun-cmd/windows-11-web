@@ -1,0 +1,156 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.desktop {
+  height: 100vh;
+  background:
+    radial-gradient(ellipse at 65% 45%, #c4e5ff, transparent 38%),
+    radial-gradient(ellipse at 55% 65%, #397cc6, transparent 50%),
+    linear-gradient(135deg, #071b48, #1765a8);
+}
+
+.icons {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.icons button {
+  width: 90px;
+  height: 75px;
+  color: white;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.icons button:hover {
+  background: #ffffff30;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 52px;
+  background: #edf2f9dd;
+  backdrop-filter: blur(25px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+footer button {
+  border: none;
+  background: transparent;
+  font-size: 21px;
+  padding: 9px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer button:hover {
+  background: #dce5f2;
+}
+
+.logo {
+  color: #1686d9;
+  font-size: 28px;
+}
+
+.clock {
+  position: absolute;
+  right: 15px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.clock small {
+  display: block;
+}
+
+.window {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(650px, 92vw);
+  height: min(430px, 75vh);
+  background: #f7f9fc;
+  border: 1px solid white;
+  border-radius: 9px;
+  box-shadow: 0 15px 50px #0005;
+  padding: 15px;
+}
+
+.window header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.window header button {
+  border: none;
+  background: transparent;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.files {
+  padding: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.start {
+  position: absolute;
+  left: 50%;
+  bottom: 65px;
+  transform: translateX(-50%);
+  width: min(500px, 94vw);
+  padding: 25px;
+  border-radius: 12px;
+  background: #f5f7fbeF;
+  backdrop-filter: blur(25px);
+  box-shadow: 0 10px 40px #0004;
+}
+
+.start input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccd5e2;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.apps button {
+  border: none;
+  background: transparent;
+  padding: 15px 3px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apps button:hover {
+  background: #e1e9f4;
+}
