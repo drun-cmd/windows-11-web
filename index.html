@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 11 25H2</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="desktop">
+
+  <div class="icons">
+    <button onclick="openApp('explorer')">📁<br>Проводник</button>
+    <button onclick="openApp('settings')">⚙️<br>Параметры</button>
+    <button onclick="openApp('browser')">🌐<br>Браузер</button>
+    <button onclick="openApp('pc')">🖥️<br>Этот компьютер</button>
+  </div>
+
+  <div id="start" class="start hidden">
+    <input placeholder="Поиск приложений и файлов">
+    <h3>Закреплено</h3>
+    <div class="apps">
+      <button onclick="openApp('explorer')">📁<br>Проводник</button>
+      <button onclick="openApp('settings')">⚙️<br>Параметры</button>
+      <button onclick="openApp('browser')">🌐<br>Браузер</button>
+      <button onclick="openApp('pc')">🖥️<br>Этот компьютер</button>
+    </div>
+  </div>
+
+  <div id="explorer" class="window hidden">
+    <header>
+      Проводник
+      <button onclick="closeApp('explorer')">✕</button>
+    </header>
+    <h2>Главная</h2>
+    <div class="files">
+      📁 Рабочий стол<br><br>
+      📁 Документы<br><br>
+      📁 Загрузки<br><br>
+      🖼️ Изображения<br><br>
+      🎵 Музыка
+    </div>
+  </div>
+
+  <div id="settings" class="window hidden">
+    <header>
+      Параметры
+      <button onclick="closeApp('settings')">✕</button>
+    </header>
+    <h2>Система</h2>
+    <div class="files">
+      🖥️ Дисплей<br><br>
+      🔊 Звук<br><br>
+      🔔 Уведомления<br><br>
+      🔋 Питание<br><br>
+      ℹ️ О системе
+    </div>
+  </div>
+
+  <div id="browser" class="window hidden">
+    <header>
+      Браузер
+      <button onclick="closeApp('browser')">✕</button>
+    </header>
+    <h2>Добро пожаловать</h2>
+    <input placeholder="Поиск в интернете">
+  </div>
+
+  <div id="pc" class="window hidden">
+    <header>
+      Этот компьютер
+      <button onclick="closeApp('pc')">✕</button>
+    </header>
+    <h2>Windows 11 Web Edition</h2>
+    <p>Версия интерфейса: 25H2-inspired</p>
+    <p>Демонстрационная веб-система.</p>
+  </div>
+
+  <footer>
+    <button onclick="toggleStart()">
+      <span class="logo">⊞</span>
+    </button>
+    <button onclick="openApp('explorer')">📁</button>
+    <button onclick="openApp('browser')">🌐</button>
+    <button onclick="openApp('settings')">⚙️</button>
+
+    <div class="clock">
+      <span id="time"></span>
+      <small id="date"></small>
+    </div>
+  </footer>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
